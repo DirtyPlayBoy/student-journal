@@ -1,0 +1,12 @@
+{
+    "$schema":  "https://app.kilo.ai/config.json",
+    "permission":  {
+                       "bash":  {
+                                    "git *":  "allow",
+                                    "gh *":  "allow",
+                                    "npm *":  "allow",
+                                    "npx *":  "allow",
+                                    "node *":  "allow"
+                                }
+                   }
+}
