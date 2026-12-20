@@ -40,3 +40,6 @@ Thumbs.db
 # Keep public docs
 !SETUP.md
 !README.md
+
+# Kilo workspace (локальная конфигурация, не публикуется)
+.kilo/
