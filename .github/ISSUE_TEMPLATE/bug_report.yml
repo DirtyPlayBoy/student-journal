@@ -1,0 +1,30 @@
+name: Сообщение об ошибке
+description: Опишите проблему с воспроизведением
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Что произошло
+      description: Опишите ошибку и ожидаемое поведение
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия / коммит
+  - type: dropdown
+    id: os
+    attributes:
+      label: ОС
+      options: [Windows, Linux, macOS, Android, iOS, Другое]
