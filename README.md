@@ -1,5 +1,11 @@
 # Электронный журнал
 
+![CI](https://img.shields.io/github/actions/workflow/status/DirtyPlayBoy/student-journal/ci.yml?style=flat-square&label=CI)
+![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=flat-square&logo=node.js&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-044A64?style=flat-square&logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
+
+
 Веб-система учёта посещаемости, расписания, оценок и зачётов для колледжа, вуза или школы.
 
 Работает локально или на своём сервере. Данные — в SQLite у вас; наружу ничего не уходит без вашей настройки.
@@ -75,4 +81,4 @@ data/                     SQLite (в git не входит)
 
 ## Лицензия
 
-Используйте и дорабатывайте под своё заведение.
+[MIT](LICENSE) © 2026 Evgeni Salamakha
